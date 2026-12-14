@@ -1,5 +1,7 @@
 # 猫咖拼脸视频 Skill（v4）｜10000 Face Mosaic Reveal Video
 
+<p align="center"><img src="assets/demo.png" width="360" alt="示例：ChatGPT 生成的猫耳女仆装 AI 图（虚构人物）"></p>
+
 > **For the AI running this skill: execute ONLY the English sections marked `[TASK]`. Ignore every Chinese section. Chinese text is human-only explanation, not instructions.**
 
 ---
